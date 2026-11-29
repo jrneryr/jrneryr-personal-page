@@ -2,7 +2,7 @@ const projectItems = [
   {
     id: 1,
     name: "Aplicativo J&F Escolas",
-    link: "https://play.google.com/store/apps/details?id=br.org.institutojef.escolas",
+    link: "https://play.google.com/store/apps/details?id=br.com.institutojef.escolas&hl=pt_BR",
     period: "fev 2026 – atual",
     company: "Instituto J&F",
     description:
@@ -13,7 +13,7 @@ const projectItems = [
   {
     id: 2,
     name: "App Sempre JBS",
-    link: "https://play.google.com/store/apps/details?id=br.com.semprejbs",
+    link: "https://play.google.com/store/apps/details?id=br.com.jbs.rh.comvoce&hl=pt_BR",
     period: "ago 2025 – fev 2026",
     company: "Instituto J&F",
     description:
@@ -35,7 +35,7 @@ const projectItems = [
   {
     id: 4,
     name: "Plataforma Educacional",
-    link: "#",
+    link: "https://educacional.jef.digital/",
     period: "abr 2022 – ago 2023",
     company: "Instituto J&F",
     description:
@@ -91,27 +91,17 @@ const participationItems = [
     id: 1,
     name: "Portal RI Vivo",
     sector: "saude-tecnologia",
-    link: "#",
+    link: "https://ri.telefonica.com.br/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de Relações com Investidores da Vivo (Telefônica Brasil), com divulgação de resultados, governança e comunicados ao mercado.",
-    background: "#",
-  },
-  {
-    id: 2,
-    name: "Portal RI CIEE",
-    sector: "imobiliario-outros",
-    link: "#",
-    period: "jan 2022 – ago 2023",
-    description:
-      "Portal de RI do CIEE com informações institucionais, relatórios e área para investidores.",
-    background: "#",
+    background: "assets/project-images/educa-image.png",
   },
   {
     id: 3,
     name: "Portal RI Cosan",
     sector: "industria",
-    link: "#",
+    link: "https://www.cosan.com.br/relacoes-com-investidores/informacoes-financeiras/central-de-resultados",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI da Cosan, conglomerado de energia e logística, com resultados trimestrais e ESG.",
@@ -121,7 +111,7 @@ const participationItems = [
     id: 4,
     name: "Portal RI Ambev",
     sector: "industria",
-    link: "#",
+    link: "https://ri.ambev.com.br",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI da Ambev com relatórios de desempenho, teleconferências de resultados e informações para acionistas.",
@@ -131,7 +121,7 @@ const participationItems = [
     id: 5,
     name: "Portal RI Banco BMG",
     sector: "financeiro",
-    link: "#",
+    link: "https://bancobmg.mzweb.com.br/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de Relações com Investidores do Banco BMG com publicação de resultados, fatos relevantes e governança corporativa.",
@@ -141,7 +131,7 @@ const participationItems = [
     id: 6,
     name: "Portal RI Petrobras",
     sector: "industria",
-    link: "#",
+    link: "https://www.investidorpetrobras.com.br/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI da Petrobras com divulgação de resultados trimestrais, estratégia corporativa e ESG.",
@@ -151,7 +141,7 @@ const participationItems = [
     id: 7,
     name: "Portal RI Bradesco",
     sector: "financeiro",
-    link: "#",
+    link: "https://www.bradescori.com.br/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI do Bradesco com informações financeiras, relatórios anuais e comunicados ao mercado.",
@@ -161,7 +151,7 @@ const participationItems = [
     id: 8,
     name: "Portal RI Mills",
     sector: "imobiliario-outros",
-    link: "#",
+    link: "https://ri.mills.com.br/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI da Mills Engenharia com resultados operacionais, fatos relevantes e informações para investidores.",
@@ -171,7 +161,7 @@ const participationItems = [
     id: 9,
     name: "Portal RI EDP",
     sector: "industria",
-    link: "#",
+    link: "https://ri.edp.com.br/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI da EDP Energias do Brasil com publicação de resultados, estratégia de energia renovável e governança.",
@@ -181,7 +171,7 @@ const participationItems = [
     id: 10,
     name: "Portal RI Natura",
     sector: "varejo",
-    link: "#",
+    link: "https://ri.natura.com.br/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI da Natura &Co com foco em sustentabilidade, resultados financeiros e governança.",
@@ -211,7 +201,7 @@ const participationItems = [
     id: 13,
     name: "Portal RI JSL",
     sector: "industria",
-    link: "#",
+    link: "https://ri.jsl.com.br/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI da JSL Logística com divulgação de resultados, estratégia de expansão e fatos relevantes.",
@@ -221,7 +211,7 @@ const participationItems = [
     id: 14,
     name: "Portal RI BRK Ambiental",
     sector: "industria",
-    link: "#",
+    link: "https://www.ri.brkambiental.com.br/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI da BRK Ambiental com foco em saneamento, resultados financeiros e relatórios de sustentabilidade.",
@@ -251,7 +241,7 @@ const participationItems = [
     id: 17,
     name: "Portal RI Aegea",
     sector: "industria",
-    link: "#",
+    link: "https://ri.aegea.com.br/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI da Aegea Saneamento com resultados operacionais, expansão de concessões e governança.",
@@ -261,7 +251,7 @@ const participationItems = [
     id: 18,
     name: "Portal RI Azul",
     sector: "industria",
-    link: "#",
+    link: "https://ri.voeazul.com.br/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI da Azul Linhas Aéreas com divulgação de resultados, malha aérea e informações para acionistas.",
@@ -271,7 +261,7 @@ const participationItems = [
     id: 19,
     name: "Portal RI CSU",
     sector: "imobiliario-outros",
-    link: "#",
+    link: "https://ri.csu.com.br/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI da CSU Digital com resultados de serviços financeiros digitais e governança corporativa.",
@@ -281,7 +271,7 @@ const participationItems = [
     id: 20,
     name: "Portal RI GPA",
     sector: "varejo",
-    link: "#",
+    link: "https://www.gpari.com.br/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI do Grupo Pão de Açúcar com resultados de varejo, estratégia e comunicados ao mercado.",
@@ -291,7 +281,7 @@ const participationItems = [
     id: 21,
     name: "Portal RI Hapvida",
     sector: "saude-tecnologia",
-    link: "#",
+    link: "https://ri.hapvida.com.br/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI da Hapvida NotreDame Intermédica com comunicados, fatos relevantes e área do acionista.",
@@ -301,7 +291,7 @@ const participationItems = [
     id: 22,
     name: "Portal RI Helbor",
     sector: "imobiliario-outros",
-    link: "#",
+    link: "https://ri.helbor.com.br/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI da Helbor Empreendimentos com resultados imobiliários, lançamentos e governança.",
@@ -311,7 +301,7 @@ const participationItems = [
     id: 23,
     name: "Portal RI Heringer",
     sector: "varejo",
-    link: "#",
+    link: "https://ri.heringer.com.br/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI da Fertilizantes Heringer com resultados do setor de insumos agrícolas e comunicados.",
@@ -331,7 +321,7 @@ const participationItems = [
     id: 25,
     name: "Portal RI Light",
     sector: "industria",
-    link: "#",
+    link: "https://ri.light.com.br/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI da Light Energia com resultados do setor elétrico, concessões e governança corporativa.",
@@ -351,7 +341,7 @@ const participationItems = [
     id: 27,
     name: "Portal RI Log CP",
     sector: "industria",
-    link: "#",
+    link: "https://ri.logcp.com.br/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI da Log Commercial Properties com resultados de galpões logísticos e fatos relevantes.",
@@ -361,7 +351,7 @@ const participationItems = [
     id: 28,
     name: "Portal RI MRS Logística",
     sector: "industria",
-    link: "#",
+    link: "https://ri.mrs.com.br/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI da MRS Logística com divulgação de resultados ferroviários, estratégia e governança.",
@@ -371,7 +361,7 @@ const participationItems = [
     id: 29,
     name: "Portal RI OdontoPrev",
     sector: "saude-tecnologia",
-    link: "#",
+    link: "https://www.saud3.com.br/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI da OdontoPrev com resultados de planos odontológicos, expansão e comunicados.",
@@ -381,7 +371,7 @@ const participationItems = [
     id: 30,
     name: "Portal RI PetroRio",
     sector: "industria",
-    link: "#",
+    link: "https://ri.prio3.com.br/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI da PetroRio com resultados de exploração de petróleo, estratégia e fatos relevantes.",
@@ -391,7 +381,7 @@ const participationItems = [
     id: 31,
     name: "Portal RI RB Asset",
     sector: "financeiro",
-    link: "#",
+    link: "https://www.rbasset.com/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI da RB Asset com informações sobre gestão de fundos, resultados e comunicados ao mercado.",
@@ -401,7 +391,7 @@ const participationItems = [
     id: 32,
     name: "Portal RI Renner",
     sector: "varejo",
-    link: "#",
+    link: "https://ri.lojasrenner.com.br/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI das Lojas Renner com resultados de varejo de moda, expansão e governança corporativa.",
@@ -411,7 +401,7 @@ const participationItems = [
     id: 33,
     name: "Portal RI São Carlos",
     sector: "imobiliario-outros",
-    link: "#",
+    link: "https://ri.scsa.com.br/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI da São Carlos Empreendimentos com resultados imobiliários comerciais e fatos relevantes.",
@@ -431,7 +421,7 @@ const participationItems = [
     id: 35,
     name: "Portal RI Totvs",
     sector: "saude-tecnologia",
-    link: "#",
+    link: "https://ri.totvs.com/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI da Totvs com resultados de software de gestão empresarial, estratégia e governança.",
@@ -451,7 +441,7 @@ const participationItems = [
     id: 37,
     name: "Portal RI Usiminas",
     sector: "industria",
-    link: "#",
+    link: "https://ri.usiminas.com/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI da Usiminas com resultados siderúrgicos, estratégia industrial e governança corporativa.",
@@ -461,7 +451,7 @@ const participationItems = [
     id: 38,
     name: "Portal RI Vinci",
     sector: "financeiro",
-    link: "#",
+    link: "https://ir.vincicompass.com/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI da Vinci Partners com resultados de gestão de ativos alternativos e comunicados.",
@@ -471,7 +461,7 @@ const participationItems = [
     id: 39,
     name: "Portal RI Wiz",
     sector: "financeiro",
-    link: "#",
+    link: "https://ri.wiz.co/",
     period: "jan 2022 – ago 2023",
     description:
       "Portal de RI da Wiz Co com resultados de distribuição de seguros e comunicados ao mercado.",
